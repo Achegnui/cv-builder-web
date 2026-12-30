@@ -1,0 +1,28 @@
+import React from 'react';
+import { Navbar } from '@/components/layout/Navbar';
+import { Footer } from '@/components/layout/Footer';
+import { HeroSection } from '@/components/landing/HeroSection';
+import { FormatSwitcherSection } from '@/components/landing/FormatSwitcherSection';
+import { HowItWorksSection } from '@/components/landing/HowItWorksSection';
+import { FeaturesSection } from '@/components/landing/FeaturesSection';
+import { PricingSection } from '@/components/landing/PricingSection';
+import { FaqSection } from '@/components/landing/FaqSection';
+import { AndroidSection } from '@/components/landing/AndroidSection';
+
+export default function HomePage() {
+  return (
+    <div className="flex min-h-screen flex-col">
+      <Navbar />
+      <main className="flex-1">
+        <HeroSection />
+        <FormatSwitcherSection />
+        <HowItWorksSection />
+        <FeaturesSection />
+        <PricingSection />
+        <FaqSection />
+        <AndroidSection />
+      </main>
+      <Footer />
+    </div>
+  );
+}

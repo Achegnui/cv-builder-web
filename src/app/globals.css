@@ -1,0 +1,100 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --bg-page: #F7F9F8;
+  --bg-card: #FFFFFF;
+  --bg-mint: #E8F1EE;
+  --border-card: #D3DED9;
+  --border-input: #BFD0CA;
+  --text-ink: #12201D;
+  --text-muted: #4F605B;
+  --text-teal: #0E6B5C;
+  --text-dark-teal: #0A4F43;
+  --color-primary: #0E6B5C;
+  --color-primary-hover: #0A4F43;
+  --color-amber: #F7C873;
+  --text-on-amber: #3A2600;
+  --surface-success: #D5EFE6;
+  --surface-warning: #FBEBC8;
+  --text-warning: #5A3E00;
+  --surface-alert: #FCE3D6;
+  --text-alert: #8A2C0A;
+  --accent-alert: #C2410C;
+  --overlay: rgba(18, 32, 29, 0.45);
+}
+
+.dark {
+  --bg-page: #0F1715;
+  --bg-card: #18221F;
+  --bg-mint: #1D302B;
+  --border-card: #2C3B37;
+  --border-input: #3D504A;
+  --text-ink: #EAF2EF;
+  --text-muted: #A3B5AF;
+  --text-teal: #5CC2AE;
+  --text-dark-teal: #5CC2AE;
+  --color-primary: #0E6B5C;
+  --color-primary-hover: #148573;
+  --color-amber: #F7C873;
+  --text-on-amber: #3A2600;
+  --surface-success: #1D302B;
+  --surface-warning: #3A2600;
+  --text-warning: #F7C873;
+  --surface-alert: #3A1D12;
+  --text-alert: #FFB499;
+  --accent-alert: #FFB499;
+  --overlay: rgba(15, 23, 21, 0.75);
+}
+
+@theme inline {
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-heading: var(--font-space-grotesk), ui-sans-serif, system-ui, sans-serif;
+  --color-page: var(--bg-page);
+  --color-card: var(--bg-card);
+  --color-mint: var(--bg-mint);
+  --color-card-border: var(--border-card);
+  --color-input-border: var(--border-input);
+  --color-ink: var(--text-ink);
+  --color-muted: var(--text-muted);
+  --color-teal-text: var(--text-teal);
+  --color-dark-teal: var(--text-dark-teal);
+  --color-primary: var(--color-primary);
+  --color-primary-hover: var(--color-primary-hover);
+  --color-amber: var(--color-amber);
+  --color-on-amber: var(--text-on-amber);
+  --color-success-surface: var(--surface-success);
+  --color-warning-surface: var(--surface-warning);
+  --color-warning-text: var(--text-warning);
+  --color-alert-surface: var(--surface-alert);
+  --color-alert-text: var(--text-alert);
+  --color-alert-accent: var(--accent-alert);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+body {
+  background-color: var(--bg-page);
+  color: var(--text-ink);
+  font-family: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4, .font-heading {
+  font-family: var(--font-space-grotesk), ui-sans-serif, system-ui, sans-serif;
+}
+
+:focus-visible {
+  outline: 2px solid var(--text-teal);
+  outline-offset: 2px;
+}
