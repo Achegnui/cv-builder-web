@@ -45,11 +45,6 @@ export function PricingSection() {
                   ))}
                 </ul>
               </div>
-              <div className="mt-8">
-                <ButtonLink href="/app" variant="outline" className="w-full">
-                  {t.pricing.freePlan.cta}
-                </ButtonLink>
-              </div>
             </Card>
           </SectionReveal>
 
@@ -83,9 +78,6 @@ export function PricingSection() {
               </div>
 
               <div className="mt-8 space-y-3">
-                <ButtonLink href="/app/checkout" variant="primary" className="w-full">
-                  {t.pricing.passPlan.cta}
-                </ButtonLink>
                 <div className="flex items-center justify-center gap-1.5 text-xs font-medium text-teal-text">
                   <Smartphone className="h-3.5 w-3.5" aria-hidden="true" />
                   <span>{t.pricing.passPlan.paymentNote}</span>

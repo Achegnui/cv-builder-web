@@ -4,7 +4,6 @@ import React from 'react';
 import Link from 'next/link';
 import { FileCheck2 } from 'lucide-react';
 import { useLanguage } from '@/i18n/LanguageProvider';
-import { Badge } from '@/components/ui/Badge';
 
 export function Footer() {
   const { t } = useLanguage();
@@ -26,6 +25,10 @@ export function Footer() {
             <p className="mt-3 max-w-md text-sm leading-relaxed text-muted">
               {t.footer.description}
             </p>
+            <div className="mt-4 text-xs text-muted space-y-1">
+              <p>Email: <a href="mailto:juventamukum@gmail.com" className="text-teal-text hover:underline">juventamukum@gmail.com</a></p>
+              <p>Tel: <a href="tel:+237680040174" className="text-teal-text hover:underline">+237 680 040 174</a></p>
+            </div>
           </div>
 
           <div>
@@ -49,13 +52,8 @@ export function Footer() {
                 </Link>
               </li>
               <li>
-                <Link href="/app" className="hover:text-teal-text">
-                  {t.nav.useOnWeb}
-                </Link>
-              </li>
-              <li>
-                <Link href="/admin" className="hover:text-teal-text">
-                  {t.nav.adminDemo}
+                <Link href="/#contact" className="hover:text-teal-text">
+                  Contact
                 </Link>
               </li>
             </ul>
@@ -63,25 +61,22 @@ export function Footer() {
 
           <div>
             <h2 className="font-heading text-sm font-bold uppercase tracking-wider text-ink">
-              {t.footer.legalHeading}
+              Legal
             </h2>
             <ul className="mt-3 space-y-2.5 text-sm text-muted">
               <li>
-                <Link href="/privacy" className="inline-flex items-center gap-2 hover:text-teal-text">
+                <Link href="/privacy" className="hover:text-teal-text">
                   <span>{t.footer.privacy}</span>
-                  <Badge tone="amber">{t.footer.draftTag}</Badge>
                 </Link>
               </li>
               <li>
-                <Link href="/terms" className="inline-flex items-center gap-2 hover:text-teal-text">
+                <Link href="/terms" className="hover:text-teal-text">
                   <span>{t.footer.terms}</span>
-                  <Badge tone="amber">{t.footer.draftTag}</Badge>
                 </Link>
               </li>
               <li>
-                <Link href="/refund" className="inline-flex items-center gap-2 hover:text-teal-text">
+                <Link href="/refund" className="hover:text-teal-text">
                   <span>{t.footer.refund}</span>
-                  <Badge tone="amber">{t.footer.draftTag}</Badge>
                 </Link>
               </li>
             </ul>

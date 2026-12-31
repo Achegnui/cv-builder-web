@@ -35,23 +35,10 @@ export function AndroidSection() {
           <p className="mt-4 text-base leading-relaxed text-muted">{t.android.subtitle}</p>
 
           <div className="mt-8 flex flex-wrap items-center gap-3">
-            <Button
-              type="button"
-              variant="amber"
-              size="lg"
-              onClick={() => {
-                // Placeholder Android APK download notice in frontend-only mode
-                alert('Android APK build is linked in your release pipeline.');
-              }}
-            >
-              <Download className="h-4 w-4" aria-hidden="true" />
+            <div className="inline-flex items-center gap-2 rounded-[16px] border border-card-border bg-card px-5 py-3 text-sm font-semibold text-muted shadow-sm">
+              <Download className="h-4 w-4 text-teal-text" aria-hidden="true" />
               <span>{t.android.downloadApk}</span>
-            </Button>
-
-            <ButtonLink href="/app" variant="primary" size="lg">
-              <span>{t.android.useWebInstead}</span>
-              <ArrowRight className="h-4 w-4" aria-hidden="true" />
-            </ButtonLink>
+            </div>
           </div>
 
           <p className="mt-4 text-xs font-medium text-muted">{t.android.syncNote}</p>

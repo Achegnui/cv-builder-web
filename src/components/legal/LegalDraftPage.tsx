@@ -33,20 +33,8 @@ export function LegalDraftPage({ docKey }: { docKey: LegalDocKey }) {
             <h1 className="font-heading text-3xl font-bold tracking-tight text-ink sm:text-4xl">
               {doc.title}
             </h1>
-            <Badge tone="amber">{t.footer.draftTag}</Badge>
           </div>
           <p className="mt-2 text-xs font-medium text-muted">{doc.updated}</p>
-
-          <div
-            role="note"
-            className="mt-6 flex items-start gap-3 rounded-[16px] border border-amber/60 bg-warning-surface p-4 text-warning-text"
-          >
-            <AlertTriangle className="mt-0.5 h-5 w-5 shrink-0" aria-hidden="true" />
-            <div>
-              <p className="text-sm font-bold">{t.legal.draftBannerTitle}</p>
-              <p className="text-sm">{t.legal.draftBannerBody}</p>
-            </div>
-          </div>
 
           <div className="mt-8 space-y-5">
             {doc.sections.map((section) => (

@@ -8,6 +8,7 @@ import { FeaturesSection } from '@/components/landing/FeaturesSection';
 import { PricingSection } from '@/components/landing/PricingSection';
 import { FaqSection } from '@/components/landing/FaqSection';
 import { AndroidSection } from '@/components/landing/AndroidSection';
+import { ContactSection } from '@/components/landing/ContactSection';
 
 export default function HomePage() {
   return (
@@ -21,6 +22,7 @@ export default function HomePage() {
         <PricingSection />
         <FaqSection />
         <AndroidSection />
+        <ContactSection />
       </main>
       <Footer />
     </div>

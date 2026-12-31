@@ -18,6 +18,7 @@ export function Navbar() {
     { href: '/#pricing', label: t.nav.pricing },
     { href: '/#faq', label: t.nav.faq },
     { href: '/#android-app', label: t.nav.androidApp },
+    { href: '/#contact', label: 'Contact' },
   ];
 
   return (
@@ -46,11 +47,6 @@ export function Navbar() {
         </nav>
 
         <div className="flex items-center gap-2">
-          <div className="hidden sm:flex items-center gap-2">
-            <ButtonLink href="/app" size="sm" variant="primary">
-              {t.nav.useOnWeb}
-            </ButtonLink>
-          </div>
           <LanguageSwitch />
           <ThemeToggle />
           <button
@@ -78,11 +74,6 @@ export function Navbar() {
                 {link.label}
               </Link>
             ))}
-            <div className="pt-2">
-              <ButtonLink href="/app" size="md" variant="primary" className="w-full">
-                {t.nav.useOnWeb}
-              </ButtonLink>
-            </div>
           </nav>
         </div>
       )}

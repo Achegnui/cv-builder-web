@@ -264,7 +264,7 @@ export const dictionary: Record<Language, TranslationDictionary> = {
       title: 'Craft on your phone, refine on the web',
       subtitle:
         'Start your Evidence Vault on Android during your commute, or open the full web editor on any screen. Your profile, CVs, and 30-day pass stay aligned.',
-      downloadApk: 'Download for Android',
+      downloadApk: 'Download for Android — Coming soon',
       useWebInstead: 'Use it on the web',
       syncNote: 'Works on low-end Android phones and mobile browsers from 360px up.',
       imageAlt: 'CV Builder Android app illustration showing structured CV cards and verified badges',
@@ -273,20 +273,20 @@ export const dictionary: Record<Language, TranslationDictionary> = {
       description:
         'Honest CVs for any country. Build one verified profile and adapt it cleanly to regional conventions.',
       productHeading: 'Product',
-      legalHeading: 'Legal (Drafts)',
+      legalHeading: 'Legal',
       privacy: 'Privacy Policy',
       terms: 'Terms of Service',
       refund: 'Refund Policy',
-      draftTag: 'Draft',
+      draftTag: '',
       copyright: '© 2026 CV Builder. All rights reserved.',
     },
     legal: {
-      draftBannerTitle: 'Draft document',
-      draftBannerBody: 'Plain-language summary. Have it reviewed before launch.',
+      draftBannerTitle: '',
+      draftBannerBody: '',
       backHome: 'Back to home',
       privacy: {
         title: 'Privacy Policy',
-        updated: 'Draft · Last updated December 2026',
+        updated: 'Last updated December 2026',
         sections: [
           {
             heading: 'What we store',
@@ -308,7 +308,7 @@ export const dictionary: Record<Language, TranslationDictionary> = {
       },
       terms: {
         title: 'Terms of Service',
-        updated: 'Draft · Last updated December 2026',
+        updated: 'Last updated December 2026',
         sections: [
           {
             heading: 'Using CV Builder',
@@ -326,7 +326,7 @@ export const dictionary: Record<Language, TranslationDictionary> = {
       },
       refund: {
         title: 'Refund Policy',
-        updated: 'Draft · Last updated December 2026',
+        updated: 'Last updated December 2026',
         sections: [
           {
             heading: '30-day pass purchases',

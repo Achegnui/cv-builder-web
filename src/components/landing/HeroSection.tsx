@@ -55,13 +55,12 @@ export function HeroSection() {
             transition={{ duration: 0.45, delay: 0.18 }}
             className="mt-8 flex flex-wrap items-center gap-3"
           >
-            <ButtonLink href="/app" size="lg" variant="primary">
-              <span>{t.hero.primaryCta}</span>
-              <ArrowRight className="h-4 w-4" aria-hidden="true" />
-            </ButtonLink>
-            <ButtonLink href="#android-app" size="lg" variant="outline">
-              <Smartphone className="h-4 w-4 text-teal-text" aria-hidden="true" />
+            <ButtonLink href="#android-app" size="lg" variant="primary">
+              <Smartphone className="h-4 w-4 text-white" aria-hidden="true" />
               <span>{t.hero.secondaryCta}</span>
+            </ButtonLink>
+            <ButtonLink href="#contact" size="lg" variant="outline">
+              <span>Contact</span>
             </ButtonLink>
           </motion.div>
 
