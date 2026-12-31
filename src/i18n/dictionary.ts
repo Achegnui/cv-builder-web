@@ -180,7 +180,7 @@ export const dictionary: Record<Language, TranslationDictionary> = {
           title: 'Catch errors before recruiters do',
           description:
             'Automated health checks flag duplicate companies, mixed date formats (2023-07 vs Jul 2023), missing contact fields, and GPA vs classification mix-ups.',
-          detail: '0–100 CV health score · One-tap fixes',
+          detail: '0–100 CV health score · Guided suggestions',
         },
         {
           id: 'job-match',
@@ -225,7 +225,7 @@ export const dictionary: Record<Language, TranslationDictionary> = {
         features: [
           'Everything in Free',
           'Unlimited watermark-free PDF exports',
-          'Reminder 3 days before your pass ends',
+          'Reminder in the app during the last 7 days of your pass',
           'Never auto-renews — buy again only when you need it',
         ],
         cta: 'Get a 30-day pass',
@@ -243,7 +243,7 @@ export const dictionary: Record<Language, TranslationDictionary> = {
         },
         {
           q: 'Does the 30-day pass auto-renew?',
-          a: 'Never. You pay 1,000 XAF once via MTN MoMo or Orange Money. We send a reminder 3 days before it expires, and it simply ends after 30 days unless you choose to buy another pass.',
+          a: 'Never. You pay 1,000 XAF once via MTN MoMo or Orange Money. We send a reminder in the app during the last 7 days of your pass, and it simply ends after 30 days unless you choose to buy another pass.',
         },
         {
           q: 'What happens if I use CV Builder for free?',
@@ -260,13 +260,13 @@ export const dictionary: Record<Language, TranslationDictionary> = {
       ],
     },
     android: {
-      eyebrow: 'Mobile & Web Together',
-      title: 'Craft on your phone, refine on the web',
+      eyebrow: 'Android App',
+      title: 'Craft your CV on your phone',
       subtitle:
-        'Start your Evidence Vault on Android during your commute, or open the full web editor on any screen. Your profile, CVs, and 30-day pass stay aligned.',
+        'Build your Evidence Vault and CVs on Android. The Android app is coming soon.',
       downloadApk: 'Download for Android — Coming soon',
       useWebInstead: 'Use it on the web',
-      syncNote: 'Works on low-end Android phones and mobile browsers from 360px up.',
+      syncNote: 'Works on Android phones. The Android app is coming soon.',
       imageAlt: 'CV Builder Android app illustration showing structured CV cards and verified badges',
     },
     footer: {
@@ -289,16 +289,16 @@ export const dictionary: Record<Language, TranslationDictionary> = {
         updated: 'Last updated December 2026',
         sections: [
           {
-            heading: 'What we store',
-            body: 'We store your account details, profile sections, CVs, Evidence Vault facts, and saved job descriptions so you can edit and export them at any time.',
+            heading: 'Data hosting and storage',
+            body: 'We store your account details, profile sections, CVs, Evidence Vault facts, and saved job descriptions. Data hosting is powered by Supabase, transactional emails are sent via Brevo, and mobile money payments are processed via Fapshi (which receives your mobile money number).',
           },
           {
-            heading: 'How AI uses your facts',
-            body: 'AI features only read the facts you entered and verified in your profile and Evidence Vault. Nothing is shared with employers or used to invent claims.',
+            heading: 'AI features and Google Gemini',
+            body: 'AI features send imported CV files, profile details, vault facts and job descriptions to Google Gemini; on its free tier Google may use and review this content.',
           },
           {
             heading: 'Payments and phone numbers',
-            body: 'Mobile money payments (MTN MoMo and Orange Money) are processed through our payment provider. We only store the last 4 digits of your phone number and transaction reference for receipts and support.',
+            body: 'We only store the last 4 digits of your phone number and transaction reference for receipts and support.',
           },
           {
             heading: 'Your control',
@@ -568,7 +568,7 @@ export const dictionary: Record<Language, TranslationDictionary> = {
         features: [
           'Tout ce qui est inclus dans Gratuit',
           'Exports PDF illimités sans filigrane',
-          'Rappel 3 jours avant la fin du pass',
+          'Rappel dans l’application pendant les 7 derniers jours de votre pass',
           'Aucun renouvellement automatique',
         ],
         cta: 'Obtenir un pass 30 jours',
@@ -586,7 +586,7 @@ export const dictionary: Record<Language, TranslationDictionary> = {
         },
         {
           q: 'Le pass 30 jours se renouvelle-t-il automatiquement ?',
-          a: 'Jamais. Vous payez 1 000 XAF une seule fois par MTN MoMo ou Orange Money. Nous vous envoyons un rappel 3 jours avant l’expiration, puis le pass s’arrête de lui-même.',
+          a: 'Jamais. Vous payez 1 000 XAF une seule fois par MTN MoMo ou Orange Money. Nous vous envoyons un rappel dans l’application pendant les 7 derniers jours de votre pass, puis le pass s’arrête de lui-même.',
         },
         {
           q: 'Que puis-je faire gratuitement ?',
@@ -603,13 +603,13 @@ export const dictionary: Record<Language, TranslationDictionary> = {
       ],
     },
     android: {
-      eyebrow: 'Mobile & Web réunis',
-      title: 'Préparez sur téléphone, peaufinez sur le web',
+      eyebrow: 'App Android',
+      title: 'Préparez votre CV sur Android',
       subtitle:
-        'Ajoutez vos faits dans le Coffre sur Android à tout moment, ou ouvrez l’éditeur complet sur le web. Votre profil, vos CV et votre pass 30 jours restent alignés.',
-      downloadApk: 'Télécharger sur Android',
+        'Constituez votre Coffre de preuves et vos CV sur Android. L’application Android arrive bientôt.',
+      downloadApk: 'Télécharger sur Android — Bientôt disponible',
       useWebInstead: 'Utiliser sur le web',
-      syncNote: 'Fluide dès 360px sur mobile et navigateur web.',
+      syncNote: 'Fonctionne sur les téléphones Android. L’application Android arrive bientôt.',
       imageAlt: 'Illustration de l’application Android CV Builder avec cartes de CV et badges vérifiés',
     },
     footer: {
@@ -632,16 +632,16 @@ export const dictionary: Record<Language, TranslationDictionary> = {
         updated: 'Brouillon · Mis à jour en décembre 2026',
         sections: [
           {
-            heading: 'Ce que nous enregistrons',
-            body: 'Nous enregistrons votre compte, votre profil, vos CV, les faits de votre Coffre de preuves et vos offres sauvegardées afin que vous puissiez les modifier et les exporter à tout moment.',
+            heading: 'Données et hébergement',
+            body: 'Nous enregistrons votre compte, votre profil, vos CV, les faits de votre Coffre de preuves et vos offres sauvegardées. L’hébergement des données est assuré par Supabase, les e-mails par Brevo, et les paiements par Fapshi (qui reçoit votre numéro mobile money).',
           },
           {
-            heading: 'Comment l’IA utilise vos faits',
-            body: 'L’IA lit uniquement les faits que vous avez saisis et confirmés dans votre profil et votre Coffre de preuves. Rien n’est envoyé aux employeurs ni inventé.',
+            heading: 'Fonctionnalités d’IA et Google Gemini',
+            body: 'Les fonctionnalités d’IA envoient les fichiers de CV importés, les détails du profil, les faits du coffre et les descriptions de poste à Google Gemini ; sur son offre gratuite, Google peut utiliser et examiner ce contenu.',
           },
           {
             heading: 'Paiements et numéros de téléphone',
-            body: 'Les paiements Mobile Money (MTN MoMo et Orange Money) passent par notre prestataire. Nous conservons uniquement les 4 derniers chiffres du numéro et la référence pour le reçu et l’assistance.',
+            body: 'Nous conservons uniquement les 4 derniers chiffres de votre numéro de téléphone et la référence de transaction pour les reçus et le support.',
           },
           {
             heading: 'Votre contrôle',

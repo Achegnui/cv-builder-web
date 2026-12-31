@@ -24,7 +24,7 @@ export const metadata: Metadata = {
     template: '%s | CV Builder',
   },
   description:
-    'Enter your profile once and export a CV in US, UK, German, Europass, Academic, or Technical format. Evidence Vault ensures AI only uses facts you verified.',
+    'Enter your profile once and export a CV in US, UK, German, Europass, Academic, or Technical format with your Evidence Vault.',
   keywords: [
     'CV Builder',
     'Resume Builder',
