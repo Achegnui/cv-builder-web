@@ -2,7 +2,7 @@
 
 import React from 'react';
 import Link from 'next/link';
-import { FileCheck2 } from 'lucide-react';
+import Image from 'next/image';
 import { useLanguage } from '@/i18n/LanguageProvider';
 
 export function Footer() {
@@ -17,9 +17,13 @@ export function Footer() {
               href="/"
               className="inline-flex items-center gap-2.5 font-heading text-lg font-bold text-ink"
             >
-              <span className="flex h-8 w-8 items-center justify-center rounded-xl bg-primary text-white">
-                <FileCheck2 className="h-4 w-4" aria-hidden="true" />
-              </span>
+              <Image
+                src="/images/new/icon.png"
+                alt="CV Builder Logo"
+                width={32}
+                height={32}
+                className="h-8 w-8 rounded-xl object-cover"
+              />
               <span>{t.brand.name}</span>
             </Link>
             <p className="mt-3 max-w-md text-sm leading-relaxed text-muted">

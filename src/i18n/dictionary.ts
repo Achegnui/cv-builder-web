@@ -24,18 +24,18 @@ export const dictionary: Record<Language, TranslationDictionary> = {
       badge: 'Honest AI · Evidence Vault · 6 Regional Formats',
       title: 'One profile. Every CV format.',
       subtitle:
-        'Enter your details once. We adapt the format for US, UK, German, Europass, Academic, or Technical applications—and check for mistakes before you apply.',
+        'Enter your details once. We adapt the format for US, UK, German, Europass, Academic, or Technical applications, and check for mistakes before you apply.',
       primaryCta: 'Use it on the web',
       secondaryCta: 'Get the Android app',
-      trustNote: 'Free to build and preview. 30-day pass is 1,000 XAF — never auto-renews.',
+      trustNote: 'Free to build and preview. 30-day pass is 1,000 XAF. It never auto-renews.',
       profileCardLabel: 'Your Profile & Evidence Vault',
       vaultBadge: 'Verified fact',
       assembledCvLabel: 'Assembled CV Preview',
-      sampleName: 'Alex Morgan',
+      sampleName: 'Ambe Tamukum',
       sampleRole: 'Frontend Developer',
       sampleLocation: 'Douala, Cameroon',
-      sampleFact1: 'Built property portal used by 500+ users',
-      sampleFact2: 'Cut page load time by 40% with Next.js',
+      sampleFact1: 'Built property portal used by active users',
+      sampleFact2: 'Cut page load time with Next.js',
       sampleSkills: ['React', 'Next.js', 'TypeScript', 'Tailwind CSS'],
     },
     formatSwitcher: {
@@ -54,7 +54,7 @@ export const dictionary: Record<Language, TranslationDictionary> = {
             'US resumes omit photos, age, and marital status to support fair screening. Action-first bullets lead with measurable outcomes.',
           highlightSectionTitle: 'Selected Experience',
           highlightItems: [
-            'Frontend Developer · Property Portal — Cut load time by 40% for 500+ active users.',
+            'Frontend Developer · Property Portal: Cut load time by 40% for 500+ active users.',
             'Led 3 interns in a 6-week sprint using Next.js and TypeScript.',
           ],
           extraHeaderNote: 'Douala · Remote · portfolio.dev · No photo / No DOB',
@@ -69,7 +69,7 @@ export const dictionary: Record<Language, TranslationDictionary> = {
             'UK CVs use A4 paper and open with a concise personal profile. Honours classification and GPA are kept in separate fields so they are never confused.',
           highlightSectionTitle: 'Personal Profile & Education',
           highlightItems: [
-            'BSc Computer Science — Second Class Honours (Upper Division), 2:1.',
+            'BSc Computer Science: Second Class Honours (Upper Division), 2:1.',
             'Frontend Developer with 2 years shipping accessible React & Next.js apps.',
           ],
           extraHeaderNote: 'A4 · Personal Statement · Separate Classification & GPA',
@@ -130,7 +130,7 @@ export const dictionary: Record<Language, TranslationDictionary> = {
           highlightSectionTitle: 'Technical Stack & Projects',
           highlightItems: [
             'Frontend: React, Next.js, TypeScript, Tailwind · Backend: Supabase, PostgreSQL',
-            'Property Portal (Next.js) — 500+ users, 40% faster initial load.',
+            'Property Portal (Next.js): 500+ users, 40% faster initial load.',
           ],
           extraHeaderNote: 'Grouped Stack · Project Links · Verified Metrics',
         },
@@ -145,7 +145,7 @@ export const dictionary: Record<Language, TranslationDictionary> = {
           step: '01',
           title: 'Build your profile & Evidence Vault',
           description:
-            'Enter your experience, education, skills, and measurable facts once. Mark verified facts in your Vault—the AI can only use what you confirmed.',
+            'Enter your experience, education, skills, and measurable facts once. Mark verified facts in your Vault. The AI can only use what you confirmed.',
         },
         {
           step: '02',
@@ -157,7 +157,7 @@ export const dictionary: Record<Language, TranslationDictionary> = {
           step: '03',
           title: 'Run CV Doctor & export PDF',
           description:
-            'Catch duplicate entries, mixed date formats, or GPA/classification mix-ups before downloading a clean PDF—free with watermark, or watermark-free with a 30-day pass.',
+            'Catch duplicate entries, mixed date formats, or GPA/classification mix-ups before downloading a clean PDF, which is free with watermark, or watermark-free with a 30-day pass.',
         },
       ],
     },
@@ -187,7 +187,7 @@ export const dictionary: Record<Language, TranslationDictionary> = {
           badge: 'Job Matching',
           title: 'Honest side-by-side gap reports',
           description:
-            'Paste any job description to see strong matches, partial matches, and true gaps—linked directly to your profile and Vault, with a realistic fit estimate.',
+            'Paste any job description to see strong matches, partial matches, and true gaps, linked directly to your profile and Vault, with a realistic fit estimate.',
           detail: 'Nothing sent to employers · Before/after tailoring',
         },
         {
@@ -226,7 +226,7 @@ export const dictionary: Record<Language, TranslationDictionary> = {
           'Everything in Free',
           'Unlimited watermark-free PDF exports',
           'Reminder in the app during the last 7 days of your pass',
-          'Never auto-renews — buy again only when you need it',
+          'Never auto-renews: buy again only when you need it',
         ],
         cta: 'Get a 30-day pass',
         paymentNote: 'Pay with MTN MoMo or Orange Money.',
@@ -264,7 +264,7 @@ export const dictionary: Record<Language, TranslationDictionary> = {
       title: 'Craft your CV on your phone',
       subtitle:
         'Build your Evidence Vault and CVs on Android. The Android app is coming soon.',
-      downloadApk: 'Download for Android — Coming soon',
+      downloadApk: 'Download for Android: Coming soon',
       useWebInstead: 'Use it on the web',
       syncNote: 'Works on Android phones. The Android app is coming soon.',
       imageAlt: 'CV Builder Android app illustration showing structured CV cards and verified badges',
@@ -367,18 +367,18 @@ export const dictionary: Record<Language, TranslationDictionary> = {
       badge: 'IA honnête · Coffre de preuves · 6 formats régionaux',
       title: 'Un profil. Tous les formats de CV.',
       subtitle:
-        'Saisissez vos informations une fois. Nous adaptons le format pour les États-Unis, le Royaume-Uni, l’Allemagne, Europass, l’académique ou la tech — et vérifions les erreurs avant votre candidature.',
+        'Saisissez vos informations une fois. Nous adaptons le format pour les États-Unis, le Royaume-Uni, l’Allemagne, Europass, l’académique ou la tech, et vérifions les erreurs avant votre candidature.',
       primaryCta: 'Utiliser sur le web',
       secondaryCta: 'Télécharger l’app Android',
-      trustNote: 'Création et aperçu gratuits. Pass 30 jours à 1 000 XAF — sans renouvellement automatique.',
+      trustNote: 'Création et aperçu gratuits. Pass 30 jours à 1 000 XAF, sans renouvellement automatique.',
       profileCardLabel: 'Votre profil & Coffre de preuves',
       vaultBadge: 'Fait vérifié',
       assembledCvLabel: 'Aperçu du CV assemblé',
-      sampleName: 'Alex Morgan',
+      sampleName: 'Ambe Tamukum',
       sampleRole: 'Développeur Frontend',
       sampleLocation: 'Douala, Cameroun',
-      sampleFact1: 'Portail immobilier utilisé par 500+ utilisateurs',
-      sampleFact2: 'Temps de chargement réduit de 40 % avec Next.js',
+      sampleFact1: 'Portail immobilier utilisé par les utilisateurs actifs',
+      sampleFact2: 'Temps de chargement réduit avec Next.js',
       sampleSkills: ['React', 'Next.js', 'TypeScript', 'Tailwind CSS'],
     },
     formatSwitcher: {
@@ -397,7 +397,7 @@ export const dictionary: Record<Language, TranslationDictionary> = {
             'Les CV américains omettent la photo, l’âge et la situation familiale pour une sélection équitable. Chaque point met en avant un résultat mesurable.',
           highlightSectionTitle: 'Expérience clé',
           highlightItems: [
-            'Développeur Frontend · Portail immobilier — Temps de chargement réduit de 40 % pour 500+ utilisateurs.',
+            'Développeur Frontend · Portail immobilier: Temps de chargement réduit de 40 % pour 500+ utilisateurs.',
             'Encadrement de 3 stagiaires sur un sprint de 6 semaines avec Next.js et TypeScript.',
           ],
           extraHeaderNote: 'Douala · Télétravail · portfolio.dev · Sans photo / Sans DDN',
@@ -412,7 +412,7 @@ export const dictionary: Record<Language, TranslationDictionary> = {
             'Les CV britanniques utilisent le format A4 et débutent par un profil personnel concis. La mention et la moyenne (GPA) restent séparées pour éviter toute confusion.',
           highlightSectionTitle: 'Profil personnel & Formation',
           highlightItems: [
-            'BSc Computer Science — Mention Bien (Upper Second-Class Honours, 2:1).',
+            'BSc Computer Science: Mention Bien (Upper Second-Class Honours, 2:1).',
             'Développeur Frontend avec 2 ans d’expérience sur React et Next.js.',
           ],
           extraHeaderNote: 'A4 · Profil personnel · Mention et GPA séparés',
@@ -473,7 +473,7 @@ export const dictionary: Record<Language, TranslationDictionary> = {
           highlightSectionTitle: 'Stack technique & Projets',
           highlightItems: [
             'Frontend : React, Next.js, TypeScript, Tailwind · Backend : Supabase, PostgreSQL',
-            'Portail immobilier (Next.js) — 500+ utilisateurs, chargement 40 % plus rapide.',
+            'Portail immobilier (Next.js): 500+ utilisateurs, chargement 40 % plus rapide.',
           ],
           extraHeaderNote: 'Compétences groupées · Liens projets · Chiffres vérifiés',
         },
@@ -500,7 +500,7 @@ export const dictionary: Record<Language, TranslationDictionary> = {
           step: '03',
           title: 'Lancez Docteur CV & exportez en PDF',
           description:
-            'Corrigez les doublons, dates incohérentes ou confusions GPA/mention avant de télécharger votre PDF — gratuit avec filigrane, ou sans filigrane avec un pass 30 jours.',
+            'Corrigez les doublons, dates incohérentes ou confusions GPA/mention avant de télécharger votre PDF, qui est gratuit avec filigrane, ou sans filigrane avec un pass 30 jours.',
         },
       ],
     },
@@ -530,7 +530,7 @@ export const dictionary: Record<Language, TranslationDictionary> = {
           badge: 'Compatibilité poste',
           title: 'Analyse claire des écarts face à l’offre',
           description:
-            'Collez une offre d’emploi pour voir vos points forts, correspondances partielles et vrais manques — reliés à votre profil et votre Coffre.',
+            'Collez une offre d’emploi pour voir vos points forts, correspondances partielles et vrais manques, reliés à votre profil et votre Coffre.',
           detail: 'Rien n’est envoyé aux employeurs · Avant/après ciblé',
         },
         {
@@ -607,7 +607,7 @@ export const dictionary: Record<Language, TranslationDictionary> = {
       title: 'Préparez votre CV sur Android',
       subtitle:
         'Constituez votre Coffre de preuves et vos CV sur Android. L’application Android arrive bientôt.',
-      downloadApk: 'Télécharger sur Android — Bientôt disponible',
+      downloadApk: 'Télécharger sur Android: Bientôt disponible',
       useWebInstead: 'Utiliser sur le web',
       syncNote: 'Fonctionne sur les téléphones Android. L’application Android arrive bientôt.',
       imageAlt: 'Illustration de l’application Android CV Builder avec cartes de CV et badges vérifiés',

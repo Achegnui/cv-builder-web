@@ -172,7 +172,7 @@ export function CvLivePreview({ cv, profile, items, hasActivePass }: CvLivePrevi
                 <div key={edu.id} className="flex flex-wrap items-baseline justify-between gap-2">
                   <div>
                     <p className="font-bold text-[#12201D]">
-                      {String(edu.data.degree ?? '')} — {String(edu.data.school ?? '')}
+                      {String(edu.data.degree ?? '')}, {String(edu.data.school ?? '')}
                     </p>
                     <p className="text-[11px] text-[#4F605B]">
                       {edu.data.classification ? `Classification: ${String(edu.data.classification)}` : ''}

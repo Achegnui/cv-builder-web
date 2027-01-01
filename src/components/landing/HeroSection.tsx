@@ -1,20 +1,17 @@
 'use client';
 
-import React, { useEffect, useState } from 'react';
-import { motion } from 'motion/react';
-import { ArrowRight, CheckCircle2, ShieldCheck, Smartphone, Sparkles } from 'lucide-react';
+import React from 'react';
+import Image from 'next/image';
+import { motion, useReducedMotion } from 'motion/react';
+import { ShieldCheck, ArrowRight, DeviceMobile, Sparkle, CheckCircle } from '@phosphor-icons/react';
 import { useLanguage } from '@/i18n/LanguageProvider';
 import { ButtonLink } from '@/components/ui/Button';
 import { Badge } from '@/components/ui/Badge';
 
 export function HeroSection() {
   const { t } = useLanguage();
-  const [assembled, setAssembled] = useState(false);
-
-  useEffect(() => {
-    const timer = setTimeout(() => setAssembled(true), 250);
-    return () => clearTimeout(timer);
-  }, []);
+  const shouldReduceMotion = useReducedMotion();
+  const assembled = true;
 
   return (
     <section className="relative overflow-hidden border-b border-card-border bg-page py-14 sm:py-20">
@@ -56,7 +53,7 @@ export function HeroSection() {
             className="mt-8 flex flex-wrap items-center gap-3"
           >
             <ButtonLink href="#android-app" size="lg" variant="primary">
-              <Smartphone className="h-4 w-4 text-white" aria-hidden="true" />
+              <DeviceMobile className="h-4 w-4 text-white" weight="bold" aria-hidden="true" />
               <span>{t.hero.secondaryCta}</span>
             </ButtonLink>
             <ButtonLink href="#contact" size="lg" variant="outline">
@@ -82,17 +79,10 @@ export function HeroSection() {
               <span className="text-xs font-semibold uppercase tracking-wider text-teal-text">
                 {t.hero.profileCardLabel}
               </span>
-              <button
-                type="button"
-                onClick={() => {
-                  setAssembled(false);
-                  setTimeout(() => setAssembled(true), 120);
-                }}
-                className="inline-flex items-center gap-1 rounded-full border border-input-border bg-card px-3 py-1 text-xs font-semibold text-ink hover:bg-mint/70 cursor-pointer"
-              >
-                <Sparkles className="h-3 w-3 text-teal-text" aria-hidden="true" />
-                <span>Replay</span>
-              </button>
+              <span className="inline-flex items-center gap-1.5 rounded-full border border-teal-700 bg-teal-950 px-3.5 py-1.5 text-xs font-semibold text-teal-200">
+                <Sparkle className="h-3.5 w-3.5 text-teal-300" weight="fill" aria-hidden="true" />
+                <span>Sample</span>
+              </span>
             </div>
 
             <div className="grid gap-2.5 sm:grid-cols-2">
@@ -104,7 +94,7 @@ export function HeroSection() {
               >
                 <div className="flex items-center justify-between">
                   <span className="text-xs font-semibold text-ink">{t.hero.sampleFact1}</span>
-                  <CheckCircle2 className="h-4 w-4 shrink-0 text-teal-text" aria-hidden="true" />
+                  <CheckCircle className="h-4 w-4 shrink-0 text-teal-text" weight="fill" aria-hidden="true" />
                 </div>
                 <span className="mt-1 inline-block text-[11px] font-medium text-teal-text">
                   {t.hero.vaultBadge}
@@ -119,7 +109,7 @@ export function HeroSection() {
               >
                 <div className="flex items-center justify-between">
                   <span className="text-xs font-semibold text-ink">{t.hero.sampleFact2}</span>
-                  <CheckCircle2 className="h-4 w-4 shrink-0 text-teal-text" aria-hidden="true" />
+                  <CheckCircle className="h-4 w-4 shrink-0 text-teal-text" weight="fill" aria-hidden="true" />
                 </div>
                 <span className="mt-1 inline-block text-[11px] font-medium text-teal-text">
                   {t.hero.vaultBadge}

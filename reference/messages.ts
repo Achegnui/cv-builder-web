@@ -487,7 +487,7 @@ const frenchMessages: Record<string, string> = {
   'Clear 30-day pass': 'Effacer le pass 30 jours',
   'Pay once. No trial that renews on its own.':
     'Payez une seule fois. Aucun essai qui se renouvelle automatiquement.',
-  'Demo price — no real payment': 'Prix de démonstration — aucun paiement réel',
+  'Demo price: no real payment': 'Prix de démonstration: aucun paiement réel',
   'Unlimited exports for 30 days': 'Exports illimités pendant 30 jours',
   'No watermark, PDF': 'Sans filigrane, en PDF',
   'Word (coming soon)': 'Word (bientôt disponible)',
@@ -851,7 +851,7 @@ export function translateText(text: string, language: Language): string {
 
   match = /^(.+) accent$/.exec(text);
   if (match) {
-    return `${translateText(match[1], language)} — couleur d’accent`;
+    return `${translateText(match[1], language)}, couleur d’accent`;
   }
 
   match = /^Good (morning|afternoon|evening), (.+)$/.exec(text);

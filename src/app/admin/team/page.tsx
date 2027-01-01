@@ -39,9 +39,9 @@ export default function Page() {
       <Table head={[t('Permission', 'Permission'), ...roles]}
         rows={[
           [t('View dashboards', 'Voir les tableaux de bord'), '✓', '✓', '✓'],
-          [t('Reply to support', 'Répondre au support'), '✓', '✓', '—'],
-          [t('Manage users and payments', 'Gérer utilisateurs et paiements'), '✓', '—', '—'],
-          [t('Change settings and team', 'Modifier paramètres et équipe'), '✓', '—', '—'],
+          [t('Reply to support', 'Répondre au support'), '✓', '✓', '-'],
+          [t('Manage users and payments', 'Gérer utilisateurs et paiements'), '✓', '-', '-'],
+          [t('Change settings and team', 'Modifier paramètres et équipe'), '✓', '-', '-'],
         ]} />
     </AdminPage>
   );

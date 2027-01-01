@@ -2,7 +2,8 @@
 
 import React, { useState } from 'react';
 import Link from 'next/link';
-import { FileCheck2, Menu, X } from 'lucide-react';
+import Image from 'next/image';
+import { Menu, X } from 'lucide-react';
 import { useLanguage } from '@/i18n/LanguageProvider';
 import { LanguageSwitch } from '@/components/i18n/LanguageSwitch';
 import { ThemeToggle } from '@/components/theme/ThemeToggle';
@@ -28,9 +29,13 @@ export function Navbar() {
           href="/"
           className="flex items-center gap-2.5 font-heading text-lg font-bold tracking-tight text-ink"
         >
-          <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-primary text-white">
-            <FileCheck2 className="h-5 w-5" aria-hidden="true" />
-          </span>
+          <Image
+            src="/images/new/icon.png"
+            alt="CV Builder Logo"
+            width={36}
+            height={36}
+            className="h-9 w-9 rounded-xl object-cover"
+          />
           <span>{t.brand.name}</span>
         </Link>
 

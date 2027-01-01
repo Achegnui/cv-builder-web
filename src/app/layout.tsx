@@ -20,7 +20,7 @@ const spaceGrotesk = Space_Grotesk({
 
 export const metadata: Metadata = {
   title: {
-    default: 'CV Builder — Honest CVs for Any Country',
+    default: 'CV Builder: Honest CVs for Any Country',
     template: '%s | CV Builder',
   },
   description:
@@ -37,7 +37,7 @@ export const metadata: Metadata = {
     'English French CV',
   ],
   openGraph: {
-    title: 'CV Builder — One Profile. Every CV Format.',
+    title: 'CV Builder: One Profile. Every CV Format.',
     description:
       'Build one verified profile and adapt it to US, UK, German, Europass, Academic, and Technical CV conventions. Free to build and preview.',
     type: 'website',
@@ -46,7 +46,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'CV Builder — Honest CVs for Any Country',
+    title: 'CV Builder: Honest CVs for Any Country',
     description:
       'One profile. Six regional CV formats. Evidence Vault + CV Doctor + Job Matching.',
   },
