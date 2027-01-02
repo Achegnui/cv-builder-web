@@ -54,7 +54,7 @@ export const dictionary: Record<Language, TranslationDictionary> = {
             'US resumes omit photos, age, and marital status to support fair screening. Action-first bullets lead with measurable outcomes.',
           highlightSectionTitle: 'Selected Experience',
           highlightItems: [
-            'Frontend Developer · Property Portal: Cut load time by 40% for 500+ active users.',
+            'Frontend Developer · Property Portal: Made pages load faster for daily users.',
             'Led 3 interns in a 6-week sprint using Next.js and TypeScript.',
           ],
           extraHeaderNote: 'Douala · Remote · portfolio.dev · No photo / No DOB',
@@ -130,7 +130,7 @@ export const dictionary: Record<Language, TranslationDictionary> = {
           highlightSectionTitle: 'Technical Stack & Projects',
           highlightItems: [
             'Frontend: React, Next.js, TypeScript, Tailwind · Backend: Supabase, PostgreSQL',
-            'Property Portal (Next.js): 500+ users, 40% faster initial load.',
+            'Property Portal (Next.js): faster first load for daily users.',
           ],
           extraHeaderNote: 'Grouped Stack · Project Links · Verified Metrics',
         },
@@ -397,7 +397,7 @@ export const dictionary: Record<Language, TranslationDictionary> = {
             'Les CV américains omettent la photo, l’âge et la situation familiale pour une sélection équitable. Chaque point met en avant un résultat mesurable.',
           highlightSectionTitle: 'Expérience clé',
           highlightItems: [
-            'Développeur Frontend · Portail immobilier: Temps de chargement réduit de 40 % pour 500+ utilisateurs.',
+            'Développeur Frontend · Portail immobilier: Pages plus rapides pour les utilisateurs.',
             'Encadrement de 3 stagiaires sur un sprint de 6 semaines avec Next.js et TypeScript.',
           ],
           extraHeaderNote: 'Douala · Télétravail · portfolio.dev · Sans photo / Sans DDN',
@@ -473,7 +473,7 @@ export const dictionary: Record<Language, TranslationDictionary> = {
           highlightSectionTitle: 'Stack technique & Projets',
           highlightItems: [
             'Frontend : React, Next.js, TypeScript, Tailwind · Backend : Supabase, PostgreSQL',
-            'Portail immobilier (Next.js): 500+ utilisateurs, chargement 40 % plus rapide.',
+            'Portail immobilier (Next.js): premier chargement plus rapide.',
           ],
           extraHeaderNote: 'Compétences groupées · Liens projets · Chiffres vérifiés',
         },

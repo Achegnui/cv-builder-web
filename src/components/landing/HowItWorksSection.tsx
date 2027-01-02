@@ -1,64 +1,41 @@
 'use client';
 
-import React from 'react';
+import React, { useState } from 'react';
+import { motion } from 'motion/react';
 import Image from 'next/image';
-import { ShieldCheck, Stack, FileArrowDown } from '@phosphor-icons/react';
 import { useLanguage } from '@/i18n/LanguageProvider';
 import { SectionReveal } from '@/components/motion/MotionPrimitives';
-import { Card } from '@/components/ui/Card';
-
-const stepIcons = [ShieldCheck, Stack, FileArrowDown];
 
 export function HowItWorksSection() {
   const { t } = useLanguage();
+  const [active, setActive] = useState(0);
 
   return (
-    <section className="border-b border-card-border bg-page py-20 sm:py-32">
-      <div className="mx-auto max-w-6xl px-4 sm:px-6">
-        <SectionReveal className="max-w-3xl text-left">
-          <p className="text-xs font-bold uppercase tracking-widest text-teal-text">
-            {t.howItWorks.eyebrow}
-          </p>
-          <h2 className="mt-2 font-heading text-4xl sm:text-5xl font-extrabold tracking-tight text-ink">
-            {t.howItWorks.title}
-          </h2>
+    <section className="bg-page py-20 sm:py-32">
+      <div className="mx-auto max-w-6xl px-6">
+        <SectionReveal className="max-w-3xl">
+          <h2 className="font-heading text-4xl font-bold tracking-tight text-ink sm:text-5xl">{t.howItWorks.title}</h2>
           <p className="mt-4 text-lg text-muted">{t.howItWorks.subtitle}</p>
         </SectionReveal>
 
-        <div className="mt-14 grid gap-8 lg:grid-cols-12 items-center">
-          <div className="lg:col-span-5">
-            <div className="overflow-hidden rounded-[24px] border border-card-border bg-mint/30 p-2 shadow-sm">
-              <Image
-                src="/images/new/african graduate 2.jpg"
-                alt="Ambe Tamukum career workflow"
-                width={800}
-                height={1000}
-                className="h-auto w-full rounded-[20px] object-cover"
-              />
-            </div>
+        <div className="mt-14 grid gap-12 lg:grid-cols-2">
+          <div className="relative min-h-[420px] overflow-hidden rounded-[28px] lg:sticky lg:top-24 lg:h-[70vh]">
+            <Image src="/images/site/graduate-2.jpg" alt="" fill sizes="(min-width: 1024px) 50vw, 100vw" className="object-cover object-top" />
           </div>
-
-          <div className="lg:col-span-7 grid gap-6">
-            {t.howItWorks.steps.map((item, idx) => {
-              const Icon = stepIcons[idx % stepIcons.length];
-              return (
-                <SectionReveal key={item.step} delay={idx * 0.08}>
-                  <Card className="h-full p-6">
-                    <div className="flex items-center justify-between">
-                      <span className="inline-flex h-12 w-12 items-center justify-center rounded-2xl bg-mint text-teal-text">
-                        <Icon className="h-6 w-6" weight="fill" aria-hidden="true" />
-                      </span>
-                      <span className="font-heading text-2xl font-bold text-teal-text/40">
-                        {item.step}
-                      </span>
-                    </div>
-                    <h3 className="mt-4 font-heading text-xl font-bold text-ink">{item.title}</h3>
-                    <p className="mt-2 text-sm leading-relaxed text-muted font-medium">{item.description}</p>
-                  </Card>
-                </SectionReveal>
-              );
-            })}
-          </div>
+          <ol>
+            {t.howItWorks.steps.map((item, i) => (
+              <motion.li key={item.step} onViewportEnter={() => setActive(i)} viewport={{ margin: '-45% 0px -45% 0px' }} className="relative flex min-h-[14rem] items-center p-6 sm:p-8">
+                {active === i && <motion.span layoutId="step-highlight" className="absolute inset-0 rounded-[28px] bg-mint" transition={{ type: 'spring', bounce: 0.18, duration: 0.6 }} />}
+                <div className="relative flex gap-6">
+                  <span className="font-heading text-3xl font-bold text-teal-text">{item.step}</span>
+                  <div>
+                    <h3 className="font-heading text-2xl font-bold text-ink">{item.title}</h3>
+                    <p className="mt-2 leading-relaxed text-muted">{item.description}</p>
+                  </div>
+                </div>
+              </motion.li>
+            ))}
+          </ol>
         </div>
       </div>
     </section>

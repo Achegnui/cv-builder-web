@@ -19,7 +19,7 @@ export function FormatSwitcherSection() {
   const active = t.formatSwitcher.regions[selected];
 
   return (
-    <section id="formats" className="border-b border-card-border bg-card py-20 sm:py-32">
+    <section id="formats" className="bg-card py-20 sm:py-32">
       <div className="mx-auto max-w-6xl px-4 sm:px-6">
         <SectionReveal className="max-w-3xl text-left">
           <p className="text-xs font-bold uppercase tracking-widest text-teal-text">{t.formatSwitcher.eyebrow}</p>
@@ -48,15 +48,13 @@ export function FormatSwitcherSection() {
 
         <div className="mt-10 grid gap-8 lg:grid-cols-12 items-center">
           <div className="lg:col-span-8">
-            <AnimatePresence mode="wait">
+            <AnimatePresence mode="popLayout" initial={false}>
               <motion.div
-                key={selected}
-                initial={{ opacity: 0, y: 10 }}
-                animate={{ opacity: 1, y: 0 }}
-                exit={{ opacity: 0, y: -10 }}
+                layout
+                transition={{ type: 'spring', bounce: 0.15, duration: 0.6 }}
                 className="rounded-[24px] border border-card-border bg-page p-8 shadow-sm"
               >
-                <div className="flex flex-wrap items-center justify-between gap-4 border-b border-card-border pb-6">
+                <div className="flex flex-wrap items-center justify-between gap-4 pb-6">
                   <div>
                     <h3 className="font-heading text-2xl font-bold text-ink">{t.hero.sampleName}</h3>
                     <p className="mt-1 text-xs font-semibold text-muted">{active.extraHeaderNote}</p>
@@ -78,14 +76,14 @@ export function FormatSwitcherSection() {
 
                   <div className="rounded-[18px] border border-card-border bg-card p-6 md:col-span-7">
                     <h4 className="font-heading text-xs font-bold uppercase tracking-wider text-ink">{active.highlightSectionTitle}</h4>
-                    <ul className="mt-4 space-y-3 text-sm text-ink font-medium">
+                    <ul className="mt-4 space-y-3 text-sm text-ink font-medium"><AnimatePresence mode="popLayout" initial={false}>
                       {active.highlightItems.map((item) => (
-                        <li key={item} className="flex items-start gap-3">
+                        <motion.li key={item} layout initial={{ opacity: 0, x: 24 }} animate={{ opacity: 1, x: 0 }} exit={{ opacity: 0, x: -24 }} className="flex items-start gap-3">
                           <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-primary" />
                           <span>{item}</span>
-                        </li>
+                        </motion.li>
                       ))}
-                    </ul>
+                    </AnimatePresence></ul>
                   </div>
                 </div>
               </motion.div>
@@ -94,7 +92,7 @@ export function FormatSwitcherSection() {
 
           <div className="lg:col-span-4">
             <div className="overflow-hidden rounded-[24px] border border-card-border bg-mint/30 p-2 shadow-sm">
-              <Image src="/images/new/cv 2.jpg" alt="Sample CV" width={800} height={1000} className="h-auto w-full rounded-[20px] object-cover" />
+              <Image src="/images/site/cv-desk.jpg" alt="Sample CV" width={800} height={1000} className="h-auto w-full rounded-[20px] object-cover" />
             </div>
           </div>
         </div>

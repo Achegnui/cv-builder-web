@@ -11,7 +11,7 @@ export function FaqSection() {
   const [openIndex, setOpenIndex] = useState<number | null>(0);
 
   return (
-    <section id="faq" className="border-b border-card-border bg-card py-20 sm:py-32">
+    <section id="faq" className="bg-card py-20 sm:py-32">
       <div className="mx-auto max-w-4xl px-4 sm:px-6">
         <SectionReveal className="text-left">
           <p className="text-xs font-bold uppercase tracking-widest text-teal-text">
@@ -53,7 +53,7 @@ export function FaqSection() {
                       exit={{ opacity: 0, height: 0 }}
                       transition={{ duration: 0.22, ease: [0.22, 1, 0.36, 1] }}
                     >
-                      <div className="border-t border-card-border px-8 py-5 text-sm leading-relaxed text-muted font-medium">
+                      <div className="px-8 py-5 text-sm leading-relaxed text-muted font-medium">
                         {item.a}
                       </div>
                     </motion.div>

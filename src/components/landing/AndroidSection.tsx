@@ -10,12 +10,12 @@ export function AndroidSection() {
   const { t } = useLanguage();
 
   return (
-    <section id="android-app" className="border-b border-card-border bg-page py-20 sm:py-32">
+    <section id="android-app" className="bg-page py-20 sm:py-32">
       <div className="mx-auto grid max-w-6xl items-center gap-12 px-4 sm:px-6 lg:grid-cols-12">
         <SectionReveal className="lg:col-span-6">
           <div className="overflow-hidden rounded-[24px] border border-card-border bg-mint/30 p-2 shadow-sm">
             <Image
-              src="/images/new/phone 1.jpg"
+              src="/images/site/phone.jpg"
               alt={t.android.imageAlt}
               width={1200}
               height={675}

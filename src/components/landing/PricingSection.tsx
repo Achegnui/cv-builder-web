@@ -12,7 +12,7 @@ export function PricingSection() {
   const { t } = useLanguage();
 
   return (
-    <section id="pricing" className="border-b border-card-border bg-page py-20 sm:py-32">
+    <section id="pricing" className="bg-page py-20 sm:py-32">
       <div className="mx-auto max-w-6xl px-4 sm:px-6">
         <SectionReveal className="max-w-3xl text-left">
           <p className="text-xs font-bold uppercase tracking-widest text-teal-text">
@@ -77,12 +77,12 @@ export function PricingSection() {
                 </ul>
               </div>
 
-              <div className="mt-10 space-y-4 border-t border-card-border pt-6">
-                {/* MTN MoMo & Orange Money Logos (files exist in public/images/new) */}
+              <div className="mt-10 space-y-4 pt-6">
+                {/* MTN MoMo & Orange Money Logos (files exist in public/logos) */}
                 <div className="flex items-center gap-4">
                   <div className="relative h-9 w-16 overflow-hidden rounded-md border border-card-border bg-white shadow-xs">
                     <Image
-                      src="/images/new/mtn momo.webp"
+                      src="/logos/mtn-momo.png"
                       alt="MTN MoMo"
                       fill
                       className="object-contain p-1"
@@ -90,7 +90,7 @@ export function PricingSection() {
                   </div>
                   <div className="relative h-9 w-16 overflow-hidden rounded-md border border-card-border bg-white shadow-xs">
                     <Image
-                      src="/images/new/orange money logo.png"
+                      src="/logos/orange-money.png"
                       alt="Orange Money"
                       fill
                       className="object-contain p-1"

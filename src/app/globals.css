@@ -49,8 +49,8 @@
 }
 
 @theme inline {
-  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
-  --font-heading: var(--font-space-grotesk), ui-sans-serif, system-ui, sans-serif;
+  --font-sans: 'Instrument Sans Variable', ui-sans-serif, system-ui, sans-serif;
+  --font-heading: 'Bricolage Grotesque Variable', ui-sans-serif, system-ui, sans-serif;
   --color-page: var(--bg-page);
   --color-card: var(--bg-card);
   --color-mint: var(--bg-mint);
@@ -85,13 +85,13 @@ html {
 body {
   background-color: var(--bg-page);
   color: var(--text-ink);
-  font-family: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  font-family: 'Instrument Sans Variable', ui-sans-serif, system-ui, sans-serif;
   -webkit-font-smoothing: antialiased;
   overflow-x: hidden;
 }
 
 h1, h2, h3, h4, .font-heading {
-  font-family: var(--font-space-grotesk), ui-sans-serif, system-ui, sans-serif;
+  font-family: 'Bricolage Grotesque Variable', ui-sans-serif, system-ui, sans-serif;
 }
 
 :focus-visible {

@@ -3,184 +3,43 @@
 import React from 'react';
 import Image from 'next/image';
 import { motion, useReducedMotion } from 'motion/react';
-import { ShieldCheck, ArrowRight, DeviceMobile, Sparkle, CheckCircle } from '@phosphor-icons/react';
+import { ArrowRight } from '@phosphor-icons/react';
 import { useLanguage } from '@/i18n/LanguageProvider';
 import { ButtonLink } from '@/components/ui/Button';
-import { Badge } from '@/components/ui/Badge';
 
 export function HeroSection() {
   const { t } = useLanguage();
-  const shouldReduceMotion = useReducedMotion();
-  const assembled = true;
+  const still = useReducedMotion();
 
   return (
-    <section className="relative overflow-hidden border-b border-card-border bg-page py-14 sm:py-20">
-      <div className="mx-auto grid max-w-6xl items-center gap-12 px-4 sm:px-6 lg:grid-cols-12">
-        <div className="lg:col-span-6">
-          <motion.div
-            initial={{ opacity: 0, y: 12 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.35 }}
-          >
-            <Badge tone="mint" className="mb-5">
-              <ShieldCheck className="h-3.5 w-3.5" aria-hidden="true" />
-              <span>{t.hero.badge}</span>
-            </Badge>
-          </motion.div>
+    <section className="relative bg-page lg:grid lg:min-h-[640px] lg:grid-cols-2">
+      <motion.div
+        className="relative h-[420px] sm:h-[520px] lg:order-2 lg:h-auto"
+        initial={still ? false : { clipPath: 'inset(0 0 100% 0)' }}
+        animate={{ clipPath: 'inset(0 0 0% 0)' }}
+        transition={{ duration: 0.9, ease: [0.22, 1, 0.36, 1] }}
+      >
+        <Image src="/images/site/graduate-1.jpg" alt="" fill priority sizes="(min-width: 1024px) 50vw, 100vw" className="object-cover object-[center_30%]" />
+      </motion.div>
 
-          <motion.h1
-            initial={{ opacity: 0, y: 16 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.45, delay: 0.05 }}
-            className="font-heading text-4xl font-bold leading-[1.1] tracking-tight text-ink sm:text-5xl lg:text-[52px]"
-          >
-            {t.hero.title}
-          </motion.h1>
-
-          <motion.p
-            initial={{ opacity: 0, y: 16 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.45, delay: 0.12 }}
-            className="mt-5 max-w-xl text-base leading-relaxed text-muted sm:text-lg"
-          >
-            {t.hero.subtitle}
-          </motion.p>
-
-          <motion.div
-            initial={{ opacity: 0, y: 16 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.45, delay: 0.18 }}
-            className="mt-8 flex flex-wrap items-center gap-3"
-          >
-            <ButtonLink href="#android-app" size="lg" variant="primary">
-              <DeviceMobile className="h-4 w-4 text-white" weight="bold" aria-hidden="true" />
+      <div className="flex items-center px-6 py-14 sm:px-10 lg:justify-end lg:py-24 lg:pr-16">
+        <div className="max-w-xl">
+          <h1 className="font-heading text-5xl font-bold leading-[1.02] tracking-tight text-ink sm:text-6xl xl:text-7xl">
+            {t.hero.title.split(' ').map((word, i) => (
+              <React.Fragment key={`${word}-${i}`}>
+                <motion.span className="inline-block" initial={still ? false : { opacity: 0, y: 28 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.25 + i * 0.07, type: 'spring', bounce: 0.2 }}>{word}</motion.span>{' '}
+              </React.Fragment>
+            ))}
+          </h1>
+          <p className="mt-6 text-lg leading-relaxed text-muted">{t.hero.subtitle}</p>
+          <div className="mt-9 flex flex-wrap items-center gap-6">
+            <ButtonLink href="#android-app" size="lg" variant="primary" className="group">
               <span>{t.hero.secondaryCta}</span>
+              <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1 motion-reduce:transform-none" weight="bold" aria-hidden="true" />
             </ButtonLink>
-            <ButtonLink href="#contact" size="lg" variant="outline">
-              <span>Contact</span>
-            </ButtonLink>
-          </motion.div>
-
-          <motion.p
-            initial={{ opacity: 0 }}
-            animate={{ opacity: 1 }}
-            transition={{ duration: 0.4, delay: 0.25 }}
-            className="mt-4 text-xs font-medium text-muted sm:text-sm"
-          >
-            {t.hero.trustNote}
-          </motion.p>
-        </div>
-
-        {/* Animated Profile -> Assembled CV Card */}
-        <div className="lg:col-span-6">
-          <div className="relative rounded-[20px] border border-card-border bg-mint/50 p-4 sm:p-6">
-            {/* Source Profile Chips */}
-            <div className="mb-4 flex items-center justify-between gap-2">
-              <span className="text-xs font-semibold uppercase tracking-wider text-teal-text">
-                {t.hero.profileCardLabel}
-              </span>
-              <span className="inline-flex items-center gap-1.5 rounded-full border border-teal-700 bg-teal-950 px-3.5 py-1.5 text-xs font-semibold text-teal-200">
-                <Sparkle className="h-3.5 w-3.5 text-teal-300" weight="fill" aria-hidden="true" />
-                <span>Sample</span>
-              </span>
-            </div>
-
-            <div className="grid gap-2.5 sm:grid-cols-2">
-              <motion.div
-                initial={{ opacity: 0, x: -16 }}
-                animate={assembled ? { opacity: 1, x: 0 } : { opacity: 0.3, x: -12 }}
-                transition={{ duration: 0.4, delay: 0.05 }}
-                className="rounded-[14px] border border-card-border bg-card px-3.5 py-2.5"
-              >
-                <div className="flex items-center justify-between">
-                  <span className="text-xs font-semibold text-ink">{t.hero.sampleFact1}</span>
-                  <CheckCircle className="h-4 w-4 shrink-0 text-teal-text" weight="fill" aria-hidden="true" />
-                </div>
-                <span className="mt-1 inline-block text-[11px] font-medium text-teal-text">
-                  {t.hero.vaultBadge}
-                </span>
-              </motion.div>
-
-              <motion.div
-                initial={{ opacity: 0, x: 16 }}
-                animate={assembled ? { opacity: 1, x: 0 } : { opacity: 0.3, x: 12 }}
-                transition={{ duration: 0.4, delay: 0.14 }}
-                className="rounded-[14px] border border-card-border bg-card px-3.5 py-2.5"
-              >
-                <div className="flex items-center justify-between">
-                  <span className="text-xs font-semibold text-ink">{t.hero.sampleFact2}</span>
-                  <CheckCircle className="h-4 w-4 shrink-0 text-teal-text" weight="fill" aria-hidden="true" />
-                </div>
-                <span className="mt-1 inline-block text-[11px] font-medium text-teal-text">
-                  {t.hero.vaultBadge}
-                </span>
-              </motion.div>
-            </div>
-
-            {/* Assembled CV Sheet */}
-            <motion.div
-              initial={{ opacity: 0, y: 20, scale: 0.98 }}
-              animate={
-                assembled
-                  ? { opacity: 1, y: 0, scale: 1 }
-                  : { opacity: 0.4, y: 14, scale: 0.98 }
-              }
-              transition={{ duration: 0.5, delay: 0.22, ease: [0.22, 1, 0.36, 1] }}
-              className="mt-4 rounded-[20px] border border-card-border bg-card p-5 shadow-sm sm:p-6"
-            >
-              <div className="flex flex-wrap items-start justify-between gap-2 border-b border-card-border pb-4">
-                <div>
-                  <p className="text-[11px] font-semibold uppercase tracking-wider text-teal-text">
-                    {t.hero.assembledCvLabel}
-                  </p>
-                  <h2 className="mt-1 font-heading text-xl font-bold text-ink">
-                    {t.hero.sampleName}
-                  </h2>
-                  <p className="text-sm font-medium text-muted">
-                    {t.hero.sampleRole} · {t.hero.sampleLocation}
-                  </p>
-                </div>
-                <Badge tone="amber">US · Letter</Badge>
-              </div>
-
-              <div className="mt-4 space-y-2.5">
-                <motion.div
-                  initial={{ opacity: 0, y: 8 }}
-                  animate={assembled ? { opacity: 1, y: 0 } : { opacity: 0, y: 8 }}
-                  transition={{ duration: 0.35, delay: 0.34 }}
-                  className="flex items-start gap-2 text-sm text-ink"
-                >
-                  <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-primary" />
-                  <span>{t.hero.sampleFact1}</span>
-                </motion.div>
-                <motion.div
-                  initial={{ opacity: 0, y: 8 }}
-                  animate={assembled ? { opacity: 1, y: 0 } : { opacity: 0, y: 8 }}
-                  transition={{ duration: 0.35, delay: 0.42 }}
-                  className="flex items-start gap-2 text-sm text-ink"
-                >
-                  <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-primary" />
-                  <span>{t.hero.sampleFact2}</span>
-                </motion.div>
-              </div>
-
-              <motion.div
-                initial={{ opacity: 0 }}
-                animate={assembled ? { opacity: 1 } : { opacity: 0 }}
-                transition={{ duration: 0.35, delay: 0.5 }}
-                className="mt-5 flex flex-wrap gap-2 border-t border-card-border pt-4"
-              >
-                {t.hero.sampleSkills.map((skill) => (
-                  <span
-                    key={skill}
-                    className="rounded-full bg-mint px-3 py-1 text-xs font-semibold text-teal-text"
-                  >
-                    {skill}
-                  </span>
-                ))}
-              </motion.div>
-            </motion.div>
+            <a href="#pricing" className="text-sm font-semibold text-ink underline underline-offset-4">{t.nav.pricing}</a>
           </div>
+          <p className="mt-8 pt-5 text-sm text-muted">{t.hero.trustNote}</p>
         </div>
       </div>
     </section>

@@ -7,7 +7,7 @@ import { Card } from '@/components/ui/Card';
 
 export function ContactSection() {
   return (
-    <section id="contact" className="border-b border-card-border bg-page py-20 sm:py-32">
+    <section id="contact" className="bg-page py-20 sm:py-32">
       <div className="mx-auto max-w-4xl px-4 sm:px-6">
         <SectionReveal className="text-left">
           <p className="text-xs font-bold uppercase tracking-widest text-teal-text">

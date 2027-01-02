@@ -9,7 +9,7 @@ export function Footer() {
   const { t } = useLanguage();
 
   return (
-    <footer className="border-t border-card-border bg-card">
+    <footer className="bg-card">
       <div className="mx-auto max-w-6xl px-4 py-12 sm:px-6">
         <div className="grid gap-10 md:grid-cols-4">
           <div className="md:col-span-2">
@@ -18,7 +18,7 @@ export function Footer() {
               className="inline-flex items-center gap-2.5 font-heading text-lg font-bold text-ink"
             >
               <Image
-                src="/images/new/icon.png"
+                src="/images/site/icon.png"
                 alt="CV Builder Logo"
                 width={32}
                 height={32}
@@ -87,7 +87,7 @@ export function Footer() {
           </div>
         </div>
 
-        <div className="mt-10 border-t border-card-border pt-6 text-xs text-muted">
+        <div className="mt-10 pt-6 text-xs text-muted">
           {t.footer.copyright}
         </div>
       </div>
