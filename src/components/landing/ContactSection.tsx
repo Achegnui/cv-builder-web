@@ -29,10 +29,10 @@ export function ContactSection() {
             <div>
               <p className="text-xs font-bold uppercase tracking-wider text-muted">Email Us</p>
               <a
-                href="mailto:juventamukum@gmail.com"
+                href="mailto:hello@cv-builder.live"
                 className="mt-1.5 font-heading text-lg font-bold text-ink hover:text-teal-text transition-colors block"
               >
-                juventamukum@gmail.com
+                hello@cv-builder.live
               </a>
             </div>
           </Card>

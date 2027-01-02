@@ -30,7 +30,7 @@ export function Footer() {
               {t.footer.description}
             </p>
             <div className="mt-4 text-xs text-muted space-y-1">
-              <p>Email: <a href="mailto:juventamukum@gmail.com" className="text-teal-text hover:underline">juventamukum@gmail.com</a></p>
+              <p>Email: <a href="mailto:hello@cv-builder.live" className="text-teal-text hover:underline">hello@cv-builder.live</a></p>
               <p>Tel: <a href="tel:+237680040174" className="text-teal-text hover:underline">+237 680 040 174</a></p>
             </div>
           </div>
