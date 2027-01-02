@@ -27,7 +27,7 @@ export const dictionary: Record<Language, TranslationDictionary> = {
         'Enter your details once. We adapt the format for US, UK, German, Europass, Academic, or Technical applications, and check for mistakes before you apply.',
       primaryCta: 'Use it on the web',
       secondaryCta: 'Get the Android app',
-      trustNote: 'Free to build and preview. 30-day pass is 1,000 XAF. It never auto-renews.',
+      trustNote: 'Free to build and preview. Pro from 1,000 XAF. It never auto-renews.',
       profileCardLabel: 'Your Profile & Evidence Vault',
       vaultBadge: 'Verified fact',
       assembledCvLabel: 'Assembled CV Preview',
@@ -196,41 +196,76 @@ export const dictionary: Record<Language, TranslationDictionary> = {
           title: 'ATS-safe by default',
           description:
             'Switch between Classic, Modern, Compact, and Academic layouts with A4 or Letter paper, optional black-only print mode, and clearly labeled ATS-safe fonts.',
-          detail: 'PDF export ready · Word export coming soon',
+          detail: 'PDF export ready · Word export with Pro',
+        },
+        {
+          id: 'cover',
+          badge: 'Cover letters',
+          title: 'A letter for each job, in minutes',
+          description:
+            'Pick a saved job and a CV. The AI drafts a letter from your verified facts, then you edit it and export it.',
+          detail: 'Pro',
+        },
+        {
+          id: 'tracker',
+          badge: 'Job tracker',
+          title: 'Know where every application stands',
+          description:
+            'Mark jobs as saved, applied, interview, offer or rejected, add notes and set a date to follow up.',
+          detail: 'Free for 5 jobs · Unlimited with Pro',
+        },
+        {
+          id: 'share',
+          badge: 'Share link',
+          title: 'Send your CV as a link or QR code',
+          description:
+            'Let an employer open your CV in a browser. Your phone and email stay hidden unless you choose to show them, and you can turn the link off.',
+          detail: 'Pro',
+        },
+        {
+          id: 'word',
+          badge: 'Word export',
+          title: 'PDF and Word, ready to send',
+          description:
+            'Download the same CV as a PDF or an editable Word document, for employers who ask for either one.',
+          detail: 'PDF free with watermark · Word with Pro',
         },
       ],
     },
     pricing: {
       eyebrow: 'Simple Pricing',
-      title: 'Pay once when you need clean exports',
-      subtitle: 'Build and preview for free as long as you want. No subscriptions, no surprise renewals.',
+      title: 'Start free. Go Pro when you need more.',
+      subtitle: 'No subscriptions. A Pro pass ends on its own.',
       freePlan: {
         name: 'Free',
         price: '0 XAF',
-        description: 'Build your profile, verify facts, and preview every format.',
+        description: 'Build your profile, verify facts and try the tools.',
         features: [
-          'Unlimited profile sections & Evidence Vault',
-          'All 6 regional formats & 4 templates',
-          'CV Doctor health checks & job matching',
-          'PDF exports include a subtle watermark',
+          '2 CVs and 5 saved jobs',
+          'All 6 regional formats and 4 templates',
+          'CV Doctor, Evidence Vault and CV import',
+          '3 uses a day of each AI tool',
+          'PDF export with a CV Builder watermark',
         ],
         cta: 'Start for free',
       },
       passPlan: {
-        badge: '30-Day Pass',
-        name: '30-Day Pass',
+        badge: 'One-time pass',
+        name: 'Pro',
         price: '1,000 XAF',
-        period: 'one-time · 30 days',
-        description: 'Pay once for 30 days of watermark-free PDF exports. Ends on its own.',
+        period: 'for 30 days',
+        altPrice: 'or 2,500 XAF for 90 days',
+        description: 'Everything in Free, with more room and clean exports.',
         features: [
-          'Everything in Free',
-          'Unlimited watermark-free PDF exports',
-          'Reminder in the app during the last 7 days of your pass',
-          'Never auto-renews: buy again only when you need it',
+          'Unlimited CVs and job tracking',
+          'PDF and Word export with no watermark',
+          'Cover letters written from your verified facts',
+          'Share a CV by link and QR code',
+          '20 uses a day of each AI tool',
         ],
-        cta: 'Get a 30-day pass',
+        cta: 'Get Pro',
         paymentNote: 'Pay with MTN MoMo or Orange Money.',
-        comingSoonNote: 'Card payments & Word (.docx) export: Coming soon.',
+        comingSoonNote: 'Claude writing and card payments: coming soon.',
       },
     },
     faq: {
@@ -242,20 +277,20 @@ export const dictionary: Record<Language, TranslationDictionary> = {
           a: 'Our AI never fabricates metrics, job titles, or skills. It drafts summaries and tailors bullet points strictly from the facts you entered and marked as verified in your Evidence Vault.',
         },
         {
-          q: 'Does the 30-day pass auto-renew?',
-          a: 'Never. You pay 1,000 XAF once via MTN MoMo or Orange Money. We send a reminder in the app during the last 7 days of your pass, and it simply ends after 30 days unless you choose to buy another pass.',
+          q: 'Does a Pro pass auto-renew?',
+          a: 'Never. You pay once by MTN MoMo or Orange Money: 1,000 XAF for 30 days or 2,500 XAF for 90 days. The app reminds you during the last 7 days, and the pass ends on its own.',
         },
         {
           q: 'What happens if I use CV Builder for free?',
-          a: 'You can create your profile, use the Evidence Vault, run CV Doctor, compare with job postings, and export PDFs for free. Free PDF exports include a watermark.',
+          a: 'You get 2 CVs, 5 saved jobs, the Evidence Vault, CV Doctor and 3 uses a day of each AI tool. PDF exports carry a watermark.',
         },
         {
           q: 'Can I switch between English and French?',
           a: 'Yes. Both the interface and CV formatting conventions support English and French, and you can switch languages at any time.',
         },
         {
-          q: 'Are Word (.docx) exports and card payments available?',
-          a: 'PDF export and Mobile Money (MTN MoMo & Orange Money) are supported now. Word export and card payments are marked Coming soon.',
+          q: 'Can I export to Word or pay by card?',
+          a: 'Word export comes with Pro. Payment is by MTN MoMo or Orange Money. Card payments are coming soon.',
         },
       ],
     },
@@ -286,11 +321,11 @@ export const dictionary: Record<Language, TranslationDictionary> = {
       backHome: 'Back to home',
       privacy: {
         title: 'Privacy Policy',
-        updated: 'Last updated December 2026',
+        updated: 'Last updated January 2027',
         sections: [
           {
             heading: 'Data hosting and storage',
-            body: 'We store your account details, profile sections, CVs, Evidence Vault facts, and saved job descriptions. Data hosting is powered by Supabase, transactional emails are sent via Brevo, and mobile money payments are processed via Fapshi (which receives your mobile money number).',
+            body: 'We store your account details, profile sections, CVs, Evidence Vault facts, saved job descriptions and cover letters. If you turn on a share link, anyone who has it can see that CV until you turn it off or your Pro pass ends. Data hosting is powered by Supabase, transactional emails are sent via Brevo, and mobile money payments are processed via Fapshi (which receives your mobile money number).',
           },
           {
             heading: 'AI features and Google Gemini',
@@ -308,15 +343,15 @@ export const dictionary: Record<Language, TranslationDictionary> = {
       },
       terms: {
         title: 'Terms of Service',
-        updated: 'Last updated December 2026',
+        updated: 'Last updated January 2027',
         sections: [
           {
             heading: 'Using CV Builder',
             body: 'CV Builder helps you format your own career information into regional CV layouts and check for common structural issues. You are responsible for the accuracy of the facts you enter.',
           },
           {
-            heading: 'Free tier and 30-day pass',
-            body: 'Building and previewing CVs is free. Free PDF exports include a watermark. A 30-day pass costs 1,000 XAF, removes the watermark for 30 days, and does not auto-renew.',
+            heading: 'Free and Pro plans',
+            body: 'The Free plan allows 2 CVs, 5 saved jobs and limited AI use, and its PDF exports carry a watermark. Pro costs 1,000 XAF for 30 days or 2,500 XAF for 90 days and does not auto-renew.',
           },
           {
             heading: 'Acceptable use',
@@ -326,11 +361,11 @@ export const dictionary: Record<Language, TranslationDictionary> = {
       },
       refund: {
         title: 'Refund Policy',
-        updated: 'Last updated December 2026',
+        updated: 'Last updated January 2027',
         sections: [
           {
-            heading: '30-day pass purchases',
-            body: 'Each 30-day pass (1,000 XAF) is a one-time payment via MTN MoMo or Orange Money that ends automatically after 30 days.',
+            heading: 'Pro pass purchases',
+            body: 'Each Pro pass (1,000 XAF for 30 days or 2,500 XAF for 90 days) is a one-time payment by MTN MoMo or Orange Money that ends on its own.',
           },
           {
             heading: 'Failed or duplicate mobile money charges',
@@ -539,41 +574,76 @@ export const dictionary: Record<Language, TranslationDictionary> = {
           title: 'Compatible ATS par défaut',
           description:
             'Alternez entre Classique, Moderne, Compact et Académique en A4 ou Letter, avec option impression noir et blanc et polices compatibles ATS.',
-          detail: 'Export PDF prêt · Export Word bientôt disponible',
+          detail: 'Export PDF prêt · Export Word avec Pro',
+        },
+        {
+          id: 'cover',
+          badge: 'Lettres de motivation',
+          title: 'Une lettre pour chaque poste',
+          description:
+            'Choisissez une offre et un CV. L’IA rédige une lettre à partir de vos faits vérifiés, puis vous la modifiez et l’exportez.',
+          detail: 'Pro',
+        },
+        {
+          id: 'tracker',
+          badge: 'Suivi des candidatures',
+          title: 'Suivez chaque candidature',
+          description:
+            'Marquez vos offres comme enregistrées, envoyées, en entretien, acceptées ou refusées, ajoutez des notes et une date de relance.',
+          detail: 'Gratuit pour 5 offres · Illimité avec Pro',
+        },
+        {
+          id: 'share',
+          badge: 'Lien de partage',
+          title: 'Envoyez votre CV par lien ou code QR',
+          description:
+            'L’employeur ouvre votre CV dans son navigateur. Téléphone et e-mail restent masqués sauf si vous les affichez, et vous pouvez désactiver le lien.',
+          detail: 'Pro',
+        },
+        {
+          id: 'word',
+          badge: 'Export Word',
+          title: 'PDF et Word, prêts à envoyer',
+          description:
+            'Téléchargez le même CV en PDF ou en document Word modifiable, selon la demande de l’employeur.',
+          detail: 'PDF gratuit avec filigrane · Word avec Pro',
         },
       ],
     },
     pricing: {
       eyebrow: 'Tarif simple',
-      title: 'Payez une fois quand vous exportez',
-      subtitle: 'Créez et prévisualisez gratuitement sans limite de temps. Aucun abonnement.',
+      title: 'Commencez gratuitement. Passez à Pro au besoin.',
+      subtitle: 'Aucun abonnement. Le pass Pro se termine tout seul.',
       freePlan: {
         name: 'Gratuit',
         price: '0 XAF',
-        description: 'Créez votre profil, vérifiez vos faits et testez chaque format.',
+        description: 'Créez votre profil, vérifiez vos faits et essayez les outils.',
         features: [
-          'Profil complet & Coffre de preuves illimité',
-          'Les 6 formats régionaux & 4 modèles',
-          'Docteur CV & analyse d’offres d’emploi',
-          'Les exports PDF portent un filigrane discret',
+          '2 CV et 5 offres enregistrées',
+          'Les 6 formats régionaux et 4 modèles',
+          'Docteur CV, Coffre de preuves et import de CV',
+          '3 utilisations par jour de chaque outil IA',
+          'Export PDF avec filigrane CV Builder',
         ],
         cta: 'Commencer gratuitement',
       },
       passPlan: {
-        badge: 'Pass 30 jours',
-        name: 'Pass 30 jours',
+        badge: 'Pass sans abonnement',
+        name: 'Pro',
         price: '1 000 XAF',
-        period: 'paiement unique · 30 jours',
-        description: 'Payez une fois pour 30 jours d’exports PDF sans filigrane. Se termine tout seul.',
+        period: 'pour 30 jours',
+        altPrice: 'ou 2 500 XAF pour 90 jours',
+        description: 'Tout le gratuit, avec plus de place et des exports sans filigrane.',
         features: [
-          'Tout ce qui est inclus dans Gratuit',
-          'Exports PDF illimités sans filigrane',
-          'Rappel dans l’application pendant les 7 derniers jours de votre pass',
-          'Aucun renouvellement automatique',
+          'CV et suivi des offres illimités',
+          'Export PDF et Word sans filigrane',
+          'Lettres de motivation à partir de vos faits vérifiés',
+          'Partage d’un CV par lien et code QR',
+          '20 utilisations par jour de chaque outil IA',
         ],
-        cta: 'Obtenir un pass 30 jours',
+        cta: 'Obtenir Pro',
         paymentNote: 'Paiement par MTN MoMo ou Orange Money.',
-        comingSoonNote: 'Paiement par carte & export Word (.docx) : Bientôt disponible.',
+        comingSoonNote: 'Rédaction avec Claude et paiement par carte : bientôt.',
       },
     },
     faq: {
@@ -585,20 +655,20 @@ export const dictionary: Record<Language, TranslationDictionary> = {
           a: 'Notre IA n’invente jamais de chiffres, de postes ou de compétences. Elle rédige vos résumés et adapte vos puces uniquement à partir des faits saisis et vérifiés dans votre Coffre de preuves.',
         },
         {
-          q: 'Le pass 30 jours se renouvelle-t-il automatiquement ?',
-          a: 'Jamais. Vous payez 1 000 XAF une seule fois par MTN MoMo ou Orange Money. Nous vous envoyons un rappel dans l’application pendant les 7 derniers jours de votre pass, puis le pass s’arrête de lui-même.',
+          q: 'Le pass Pro se renouvelle-t-il automatiquement ?',
+          a: 'Jamais. Vous payez une seule fois par MTN MoMo ou Orange Money : 1 000 XAF pour 30 jours ou 2 500 XAF pour 90 jours. L’application vous le rappelle les 7 derniers jours, puis le pass s’arrête.',
         },
         {
           q: 'Que puis-je faire gratuitement ?',
-          a: 'Vous pouvez remplir votre profil, utiliser le Coffre de preuves, lancer Docteur CV, comparer vos CV aux offres d’emploi et exporter en PDF gratuitement (avec un filigrane).',
+          a: 'Vous avez 2 CV, 5 offres enregistrées, le Coffre de preuves, Docteur CV et 3 utilisations par jour de chaque outil IA. Les PDF portent un filigrane.',
         },
         {
           q: 'Puis-je passer de l’anglais au français ?',
           a: 'Oui. L’interface et les conventions de mise en page prennent en charge l’anglais et le français à tout moment.',
         },
         {
-          q: 'L’export Word (.docx) et la carte bancaire sont-ils disponibles ?',
-          a: 'L’export PDF et le Mobile Money (MTN MoMo & Orange Money) sont disponibles. L’export Word et le paiement par carte sont indiqués « Bientôt disponible ».',
+          q: 'Puis-je exporter en Word ou payer par carte ?',
+          a: 'L’export Word est inclus dans Pro. Le paiement se fait par MTN MoMo ou Orange Money. La carte arrive bientôt.',
         },
       ],
     },
@@ -624,16 +694,16 @@ export const dictionary: Record<Language, TranslationDictionary> = {
       copyright: '© 2026 CV Builder. Tous droits réservés.',
     },
     legal: {
-      draftBannerTitle: 'Document brouillon',
-      draftBannerBody: 'Résumé en langage simple. À faire relire avant le lancement.',
+      draftBannerTitle: '',
+      draftBannerBody: '',
       backHome: 'Retour à l’accueil',
       privacy: {
         title: 'Politique de confidentialité',
-        updated: 'Brouillon · Mis à jour en décembre 2026',
+        updated: 'Mis à jour en janvier 2027',
         sections: [
           {
             heading: 'Données et hébergement',
-            body: 'Nous enregistrons votre compte, votre profil, vos CV, les faits de votre Coffre de preuves et vos offres sauvegardées. L’hébergement des données est assuré par Supabase, les e-mails par Brevo, et les paiements par Fapshi (qui reçoit votre numéro mobile money).',
+            body: 'Nous enregistrons votre compte, votre profil, vos CV, les faits de votre Coffre de preuves vos offres et vos lettres de motivation. Si vous activez un lien de partage, toute personne qui l’a peut voir ce CV jusqu’à sa désactivation ou la fin de votre pass Pro. L’hébergement des données est assuré par Supabase, les e-mails par Brevo, et les paiements par Fapshi (qui reçoit votre numéro mobile money).',
           },
           {
             heading: 'Fonctionnalités d’IA et Google Gemini',
@@ -651,15 +721,15 @@ export const dictionary: Record<Language, TranslationDictionary> = {
       },
       terms: {
         title: 'Conditions d’utilisation',
-        updated: 'Brouillon · Mis à jour en décembre 2026',
+        updated: 'Mis à jour en janvier 2027',
         sections: [
           {
             heading: 'Utilisation de CV Builder',
             body: 'CV Builder vous aide à mettre en forme vos informations selon les conventions régionales et à détecter les erreurs courantes. Vous restez responsable de l’exactitude de vos données.',
           },
           {
-            heading: 'Offre gratuite et pass 30 jours',
-            body: 'La création et l’aperçu des CV sont gratuits. Les exports PDF gratuits comportent un filigrane. Le pass 30 jours coûte 1 000 XAF, retire le filigrane pendant 30 jours et ne se renouvelle pas automatiquement.',
+            heading: 'Offres Gratuit et Pro',
+            body: 'L’offre gratuite permet 2 CV, 5 offres enregistrées et un usage limité de l’IA, avec un filigrane sur les PDF. Pro coûte 1 000 XAF pour 30 jours ou 2 500 XAF pour 90 jours, sans renouvellement automatique.',
           },
           {
             heading: 'Usage acceptable',
@@ -669,11 +739,11 @@ export const dictionary: Record<Language, TranslationDictionary> = {
       },
       refund: {
         title: 'Politique de remboursement',
-        updated: 'Brouillon · Mis à jour en décembre 2026',
+        updated: 'Mis à jour en janvier 2027',
         sections: [
           {
-            heading: 'Achats de pass 30 jours',
-            body: 'Chaque pass 30 jours (1 000 XAF) est un paiement unique par MTN MoMo ou Orange Money qui expire automatiquement après 30 jours.',
+            heading: 'Achats de pass Pro',
+            body: 'Chaque pass Pro (1 000 XAF pour 30 jours ou 2 500 XAF pour 90 jours) est un paiement unique par MTN MoMo ou Orange Money qui expire tout seul.',
           },
           {
             heading: 'Débit sans activation ou double paiement',

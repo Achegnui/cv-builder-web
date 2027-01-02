@@ -69,7 +69,10 @@ export default function RootLayout({
       <head>
         <script dangerouslySetInnerHTML={{ __html: themeInitScript }} />
       </head>
-      <body className="min-h-full flex flex-col bg-page text-ink">
+      <body
+        suppressHydrationWarning
+        className="min-h-full flex flex-col bg-page text-ink"
+      >
         <ThemeProvider>
           <LanguageProvider>
             <MotionRoot>{children}</MotionRoot>

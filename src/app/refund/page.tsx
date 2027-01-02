@@ -3,7 +3,7 @@ import { LegalDraftPage } from '@/components/legal/LegalDraftPage';
 
 export const metadata: Metadata = {
   title: 'Refund Policy',
-  description: 'Plain-language refund policy for CV Builder 30-day passes.',
+  description: 'Plain-language refund policy for CV Builder Pro passes.',
 };
 
 export default function RefundPage() {

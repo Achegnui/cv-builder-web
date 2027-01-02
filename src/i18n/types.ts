@@ -98,6 +98,7 @@ export interface TranslationDictionary {
       cta: string;
       paymentNote: string;
       comingSoonNote: string;
+      altPrice?: string;
     };
   };
   faq: {

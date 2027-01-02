@@ -66,6 +66,7 @@ export function PricingSection() {
                     {t.pricing.passPlan.period}
                   </span>
                 </div>
+                <p className="mt-2 text-sm font-semibold text-teal-text">{t.pricing.passPlan.altPrice}</p>
                 <p className="mt-3 text-sm text-muted">{t.pricing.passPlan.description}</p>
                 <ul className="mt-8 space-y-4">
                   {t.pricing.passPlan.features.map((feat) => (
